@@ -22,6 +22,6 @@
 - Digital Guardian AI | [View Website](https://my-site-09inxr0o-asrafathimabegum12.wix-vibe-site.com)
 
 ### 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/asrafathimads
+- LinkedIn: https://www.linkedin.com/in/masulaasrafathima
 - Email:asrafathima1133@gmail.com
 - GitHub:https://github.com/codebyasra
