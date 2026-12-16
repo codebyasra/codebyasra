@@ -9,17 +9,17 @@
 - 💡 Passionate about learning new technologies and building practical projects.
   
  ### 🛠️ Technical Skills
-- **Programming:Python, SQL, Java
-- **Data Analysis:Pandas, NumPy, Excel, Tableau, Power BI
-- **Machine Learning: Scikit-learn, Logistic Regression, Model Evaluation
-- **Tools:Jupyter Notebook, Git, GitHub, Streamlit
-- **Generative AI: Prompt Engineering, LLMs, RAG
+- Programming:Python, SQL, Java
+- Data Analysis:Pandas, NumPy, Excel, Tableau, Power BI
+- Machine Learning: Scikit-learn, Logistic Regression, Model Evaluation
+- Tools:Jupyter Notebook, Git, GitHub, Streamlit
+- Generative AI: Prompt Engineering, LLMs, RAG
 
 ### 📌 My Projects
 
-- **Customer Churn Prediction | [View Project on GitHub](https://github.com/codebyasra/Customer-Churn-Prediction-using-Machine-Learning) 
-- **Hotel Booking Cancellation Dashboard | [View Project on GitHub](https://github.com/codebyasra/hotel-booking-cancellations)
-- **Digital Guardian AI | [View Website](https://my-site-09inxr0o-asrafathimabegum12.wix-vibe-site.com)
+- Customer Churn Prediction | [View Project on GitHub](https://github.com/codebyasra/Customer-Churn-Prediction-using-Machine-Learning) 
+- Hotel Booking Cancellation Dashboard | [View Project on GitHub](https://github.com/codebyasra/hotel-booking-cancellations)
+- Digital Guardian AI | [View Website](https://my-site-09inxr0o-asrafathimabegum12.wix-vibe-site.com)
 
 ### 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/asra-fathima
