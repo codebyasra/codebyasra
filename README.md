@@ -23,5 +23,5 @@
 
 ### 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/asra-fathima
-- Email:asrafathimabegum12@gmail.com
-- GitHub: https://github.com/asrafathimabegum12-cloud
+- Email:asrafathima1133@gmail.com
+- GitHub:https://github.com/codebyasra
