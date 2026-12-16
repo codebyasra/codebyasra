@@ -12,7 +12,7 @@
 - **Programming:Python, SQL, Java
 - **Data Analysis:Pandas, NumPy, Excel, Tableau, Power BI
 - **Machine Learning: Scikit-learn, Logistic Regression, Model Evaluation
-- **Tools:** Jupyter Notebook, Git, GitHub, Streamlit
+- **Tools:Jupyter Notebook, Git, GitHub, Streamlit
 - **Generative AI: Prompt Engineering, LLMs, RAG
 
 ### 📌 My Projects
