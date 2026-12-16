@@ -17,7 +17,7 @@
 
 ### 📌 My Projects
 
-- **Customer Churn Prediction | [View Project on GitHub](https://github.com/asrafathimabegum12-cloud/Customer-Churn-Prediction-using-Machine-Learning) 
+- **Customer Churn Prediction | [View Project on GitHub](https://github.com/codebyasra/Customer-Churn-Prediction-using-Machine-Learning) 
 - **Hotel Booking Cancellation Dashboard | [View Project on GitHub](https://github.com/asrafathimabegum12-cloud/hotel-booking-cancellations)
 - **Digital Guardian AI | [View Website](https://my-site-09inxr0o-asrafathimabegum12.wix-vibe-site.com)
 
